@@ -1,0 +1,45 @@
+{
+  "name": "HPOJI",
+  "identifier": "local.henry.hpoji.source",
+  "subtitle": "Personal HPOJI keyboard & inline emoji",
+  "description": "Updates for the HPOJI iPhone app and keyboard.",
+  "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpoji-altstore/main/icon.png",
+  "website": "https://github.com/HenryParker37-VIP/hpoji-altstore",
+  "tintColor": "#5A6B85",
+  "apps": [
+    {
+      "name": "HPOJI",
+      "bundleIdentifier": "local.henry.hpoji",
+      "developerName": "Henry",
+      "subtitle": "Keyboard with Telex/VNI, symbols and HPOJI inline emoji",
+      "localizedDescription": "HPOJI keyboard (English, Vietnamese Telex/VNI, symbols, fancy text, kaomoji, translate) and the HPOJI app with inline emoji chat between your iPhone and Mac.",
+      "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpoji-altstore/main/icon.png",
+      "tintColor": "#5A6B85",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-05",
+          "localizedDescription": "Translate panel fits the normal keyboard height (space row always visible), compact redesign, auto-translate. App/keyboard sharing works under AltStore.",
+          "downloadURL": "https://github.com/HenryParker37-VIP/hpoji-altstore/releases/download/v0.1.1/HPOJI-iOS-v1.1.ipa",
+          "size": 14583211,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "HPOJI finds your Mac on the local network so you can send and receive HPOJI emoji directly, without the cloud."
+        }
+      }
+    }
+  ],
+  "news": []
+}
