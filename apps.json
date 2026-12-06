@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-06",
+          "localizedDescription": "112 new HPOJI faces in 7 tabs (Smiles, Love, Playful, Thinking, Sad & Worried, Sleepy & Sick, Angry) with English + Vietnamese search; earlier emoji kept under HPOJI Classic.",
+          "size": 26671706,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/HenryParker37-VIP/hpoji-altstore/releases/download/v0.1.2/HPOJI-iOS-v0.1.2.ipa"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "2",
           "date": "2026-12-05",
