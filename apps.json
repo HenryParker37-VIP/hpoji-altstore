@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-24",
+          "localizedDescription": "Vietnamese teen code: type zui zẻ, zận gòi, dzậy, fải, thík, cũg, đc… with marks in Telex and VNI. Stretched words keep the tone in the right place (gòiiii), and common English words like west and wifi stay intact.",
+          "size": 26678091,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/HenryParker37-VIP/hpoji-altstore/releases/download/v0.1.3/HPOJI-iOS-v0.1.3.ipa"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "3",
           "date": "2026-12-06",
